@@ -9,7 +9,7 @@ Web Application Dev (PHP & MySQL), Class CA23s, Jamhuriya University of Science 
 
 ## Description
 Visitors browse houses, search, filter by type and send inquiries. Agents manage their own listings.
-Admins manage users, properties, categories, pages, settings and messages. All content comes from MySQL. Coded with the help of Gemini AI $ Cluade AI.
+Admins manage users, properties, categories, pages, settings and messages. All content comes from MySQL. Coded with the help of Gemini AI & Cluade AI.
 
 ## Setup (XAMPP, PHP 8.0 or newer)
 1. Copy the `realestate` folder into `C:\xampp\htdocs\`.
